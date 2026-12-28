@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+# symlinks into .venv
+.agents/skills/developing-with-streamlit
+.claude/skills/developing-with-streamlit
+.claude/settings.local.json
+# secrets
+.env
+.streamlit/secrets.toml

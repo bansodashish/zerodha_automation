@@ -1,0 +1,3 @@
+streamlit
+pandas
+mcp>=2.4,<3
